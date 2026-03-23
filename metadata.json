@@ -1,0 +1,5 @@
+{
+  "name": "Lista de Tarefas Pro",
+  "description": "Uma aplicação de lista de tarefas com limite de 10 itens e suporte a arrastar e soltar.",
+  "requestFramePermissions": []
+}
